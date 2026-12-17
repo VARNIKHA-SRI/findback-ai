@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+e2e/test-results/
+e2e/playwright-report/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Runtime Storage & Logs
+storage/
+backend/storage/
+logs/
+*.log
+tmp_outbox/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

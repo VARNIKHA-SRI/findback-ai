@@ -1,0 +1,59 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-findback}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-findback_local_dev_pw}
+      POSTGRES_DB: ${POSTGRES_DB:-findback_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-findback} -d ${POSTGRES_DB:-findback_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-findback}:${POSTGRES_PASSWORD:-findback_local_dev_pw}@db:5432/${POSTGRES_DB:-findback_db}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      EVIDENCE_ENCRYPTION_KEY: ${EVIDENCE_ENCRYPTION_KEY:-}
+      FILE_SIGNING_SECRET: ${FILE_SIGNING_SECRET:-}
+      ALLOWED_ORIGINS: http://localhost:5173,http://localhost:3000,http://localhost
+      STORAGE_LOCAL_DIR: /app/storage/private
+      DEMO_MODE_ENABLED: ${DEMO_MODE_ENABLED:-true}
+    volumes:
+      - private_storage:/app/storage/private
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "3000:80"
+
+volumes:
+  pgdata:
+  private_storage:

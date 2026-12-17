@@ -1,0 +1,1665 @@
+{
+  "campus_id": "48be597c-510f-4864-a660-62ca67cb7023",
+  "zones": {
+    "LIB": {
+      "id": "d6a848b4-09ec-4171-9d02-bc060d228f2d",
+      "code": "LIB",
+      "name": "Central Library",
+      "adj": [
+        "BLK-A",
+        "CANTEEN"
+      ],
+      "lat": 13.0321,
+      "lng": 80.1795
+    },
+    "BLK-A": {
+      "id": "1e542ffd-5230-42e0-856f-a9f115ad6ca1",
+      "code": "BLK-A",
+      "name": "IT Block",
+      "adj": [
+        "LIB",
+        "BLK-B"
+      ],
+      "lat": 13.0325,
+      "lng": 80.1801
+    },
+    "BLK-B": {
+      "id": "de5ae97d-0539-46aa-9008-a835cdc1e48c",
+      "code": "BLK-B",
+      "name": "Mechanical Block",
+      "adj": [
+        "BLK-A",
+        "LABS"
+      ],
+      "lat": 13.0329,
+      "lng": 80.1806
+    },
+    "CANTEEN": {
+      "id": "b3f830dd-232f-4bb2-be3a-187a4d449531",
+      "code": "CANTEEN",
+      "name": "Food Court",
+      "adj": [
+        "LIB",
+        "GATE"
+      ],
+      "lat": 13.0317,
+      "lng": 80.1792
+    },
+    "AUD": {
+      "id": "2fc29935-dee3-4641-b6d7-af9ed26dce75",
+      "code": "AUD",
+      "name": "Auditorium",
+      "adj": [
+        "BLK-A"
+      ],
+      "lat": 13.0322,
+      "lng": 80.1798
+    },
+    "GATE": {
+      "id": "b9f624f1-ed47-4f27-9c23-a66dc884ec08",
+      "code": "GATE",
+      "name": "Main Gate",
+      "adj": [
+        "CANTEEN"
+      ],
+      "lat": 13.0312,
+      "lng": 80.1788
+    }
+  },
+  "found_pool": [
+    {
+      "id": "8c104c0f-5922-4724-b99b-7b424e06b3bf",
+      "category": "bags",
+      "item_name": "Matte Black Wildcraft Laptop Backpack",
+      "public_description": "Matte black 28L backpack with mesh pockets",
+      "colour": "Black",
+      "brand": "Wildcraft",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-17T09:00:00+00:00",
+      "img_bg": [
+        22,
+        26,
+        35
+      ],
+      "img_fg": [
+        60,
+        70,
+        85
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "39986750-e340-4a55-a8bb-572cdc2e0666",
+      "category": "bags",
+      "item_name": "Black American Tourister Backpack",
+      "public_description": "Black 28L laptop backpack with bottle mesh",
+      "colour": "Black",
+      "brand": "American Tourister",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-17T08:00:00+00:00",
+      "img_bg": [
+        28,
+        30,
+        42
+      ],
+      "img_fg": [
+        180,
+        95,
+        45
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "475d723c-a9f1-4870-9304-ca9a820d3d29",
+      "category": "bags",
+      "item_name": "Crimson Red Skybags Backpack",
+      "public_description": "Red 30L college backpack with rain cover",
+      "colour": "Red",
+      "brand": "Skybags",
+      "zone_code": "GATE",
+      "approx_found_at": "2026-12-17T07:00:00+00:00",
+      "img_bg": [
+        185,
+        38,
+        48
+      ],
+      "img_fg": [
+        140,
+        145,
+        155
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "63941659-a61c-4b4e-8fe2-8baae3ee684e",
+      "category": "bags",
+      "item_name": "Olive Green Canvas Duffel",
+      "public_description": "Olive gym duffel bag with shoulder strap",
+      "colour": "Green",
+      "brand": "Wildcraft",
+      "zone_code": "CANTEEN",
+      "approx_found_at": "2026-12-17T06:00:00+00:00",
+      "img_bg": [
+        55,
+        110,
+        65
+      ],
+      "img_fg": [
+        210,
+        210,
+        195
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "17a80453-4e74-4664-b77d-5b406e443a09",
+      "category": "mobile_phones",
+      "item_name": "Navy Samsung Galaxy A54",
+      "public_description": "Navy blue Android smartphone in clear bumper",
+      "colour": "Navy Blue",
+      "brand": "Samsung",
+      "zone_code": "CANTEEN",
+      "approx_found_at": "2026-12-17T05:00:00+00:00",
+      "img_bg": [
+        25,
+        55,
+        140
+      ],
+      "img_fg": [
+        190,
+        210,
+        240
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "db2e98a5-d78f-49c3-a0f1-e8bf30240660",
+      "category": "mobile_phones",
+      "item_name": "Midnight Black iPhone 14",
+      "public_description": "Black Apple smartphone with MagSafe ring cover",
+      "colour": "Black",
+      "brand": "Apple",
+      "zone_code": "AUD",
+      "approx_found_at": "2026-12-17T04:00:00+00:00",
+      "img_bg": [
+        20,
+        20,
+        24
+      ],
+      "img_fg": [
+        200,
+        200,
+        210
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "e92c31c0-92c5-4832-a412-dd8c3b019541",
+      "category": "mobile_phones",
+      "item_name": "Olive OnePlus Nord CE",
+      "public_description": "Green smartphone with matte frosted case",
+      "colour": "Green",
+      "brand": "OnePlus",
+      "zone_code": "AUD",
+      "approx_found_at": "2026-12-17T03:00:00+00:00",
+      "img_bg": [
+        55,
+        130,
+        85
+      ],
+      "img_fg": [
+        200,
+        215,
+        205
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "4b84fe98-7824-4c91-b236-2be0af03d4fb",
+      "category": "laptops",
+      "item_name": "Silver Dell Inspiron 14",
+      "public_description": "Silver 14-inch laptop inside grey sleeve",
+      "colour": "Silver",
+      "brand": "Dell",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-17T02:00:00+00:00",
+      "img_bg": [
+        175,
+        182,
+        192
+      ],
+      "img_fg": [
+        80,
+        90,
+        105
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "ea97f27a-b47d-4c0c-957b-069449a32195",
+      "category": "laptops",
+      "item_name": "Black Lenovo ThinkPad E14",
+      "public_description": "Matte black business laptop with red pointer",
+      "colour": "Black",
+      "brand": "Lenovo",
+      "zone_code": "BLK-B",
+      "approx_found_at": "2026-12-17T01:00:00+00:00",
+      "img_bg": [
+        25,
+        25,
+        28
+      ],
+      "img_fg": [
+        200,
+        40,
+        40
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "737f5383-ecba-48cc-ad5a-9cbd6f046859",
+      "category": "laptops",
+      "item_name": "HP Pavilion 65W Charger",
+      "public_description": "Black 65W laptop power brick with blue tip",
+      "colour": "Black",
+      "brand": "HP",
+      "zone_code": "BLK-B",
+      "approx_found_at": "2026-12-17T00:00:00+00:00",
+      "img_bg": [
+        28,
+        28,
+        32
+      ],
+      "img_fg": [
+        35,
+        135,
+        225
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "386385e5-96e4-48af-8837-7ad4f5b6336c",
+      "category": "wallets",
+      "item_name": "Brown Woodland Bi-Fold Wallet",
+      "public_description": "Brown leather wallet with card compartments",
+      "colour": "Brown",
+      "brand": "Woodland",
+      "zone_code": "AUD",
+      "approx_found_at": "2026-12-16T23:00:00+00:00",
+      "img_bg": [
+        120,
+        72,
+        38
+      ],
+      "img_fg": [
+        165,
+        110,
+        65
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "22d4dbec-2403-45a1-a325-6ac7c95ea1cf",
+      "category": "wallets",
+      "item_name": "Black Titan Slim Cardholder",
+      "public_description": "Black leather minimalist card holder wallet",
+      "colour": "Black",
+      "brand": "Titan",
+      "zone_code": "CANTEEN",
+      "approx_found_at": "2026-12-16T22:00:00+00:00",
+      "img_bg": [
+        20,
+        20,
+        22
+      ],
+      "img_fg": [
+        100,
+        105,
+        115
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "68ac71e6-08c7-4c3c-86b9-983d53e15105",
+      "category": "wallets",
+      "item_name": "Tan Tommy Hilfiger Card Sleeve",
+      "public_description": "Tan synthetic leather slim card sleeve",
+      "colour": "Brown",
+      "brand": "Tommy Hilfiger",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-16T21:00:00+00:00",
+      "img_bg": [
+        175,
+        120,
+        70
+      ],
+      "img_fg": [
+        35,
+        55,
+        115
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "698bc5e9-7ff0-455b-94c1-bf428c9d8558",
+      "category": "keys",
+      "item_name": "Honda Two-Wheeler Key (இருசக்கர வாகன சாவி)",
+      "public_description": "Silver Honda bike key with steel ring",
+      "colour": "Silver",
+      "brand": "Honda",
+      "zone_code": "GATE",
+      "approx_found_at": "2026-12-16T20:00:00+00:00",
+      "img_bg": [
+        180,
+        185,
+        195
+      ],
+      "img_fg": [
+        40,
+        120,
+        200
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "f286c981-618e-48fb-8039-d2081487f8ac",
+      "category": "keys",
+      "item_name": "Hostel Brass Keys on Blue Lanyard",
+      "public_description": "Two brass keys on blue nylon neck strap",
+      "colour": "Blue",
+      "brand": "Yale",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-16T19:00:00+00:00",
+      "img_bg": [
+        40,
+        90,
+        195
+      ],
+      "img_fg": [
+        210,
+        175,
+        65
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "2efa77ab-1cc8-41ec-b719-f4d0d4914c46",
+      "category": "books",
+      "item_name": "Silberschatz Operating Systems",
+      "public_description": "Blue hardcover textbook with spiral notebook",
+      "colour": "Blue",
+      "brand": "Wiley",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-16T18:00:00+00:00",
+      "img_bg": [
+        45,
+        95,
+        185
+      ],
+      "img_fg": [
+        235,
+        235,
+        240
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "2ad38003-d532-474a-8ca2-9ee851f3c8a7",
+      "category": "books",
+      "item_name": "Engineering Maths Spiral Notes",
+      "public_description": "Green spiral notebook with formula sheets",
+      "colour": "Green",
+      "brand": "Classmate",
+      "zone_code": "BLK-B",
+      "approx_found_at": "2026-12-16T17:00:00+00:00",
+      "img_bg": [
+        40,
+        145,
+        85
+      ],
+      "img_fg": [
+        240,
+        240,
+        230
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "b58772ed-9b5a-43d9-b83f-453058b48a0c",
+      "category": "books",
+      "item_name": "Data Structures Python Textbook",
+      "public_description": "Orange paperback programming textbook",
+      "colour": "Orange",
+      "brand": "Pearson",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-16T16:00:00+00:00",
+      "img_bg": [
+        225,
+        115,
+        35
+      ],
+      "img_fg": [
+        245,
+        245,
+        245
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "429dff1e-23ef-47f9-a8ca-2247395aa3a3",
+      "category": "electronics",
+      "item_name": "Sony WH-1000XM4 Headphones",
+      "public_description": "Black wireless over-ear headphones in pouch",
+      "colour": "Black",
+      "brand": "Sony",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-16T15:00:00+00:00",
+      "img_bg": [
+        25,
+        28,
+        32
+      ],
+      "img_fg": [
+        185,
+        155,
+        95
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "4f4a73ec-39a7-489a-ab02-8071bfcf00d5",
+      "category": "electronics",
+      "item_name": "Anker 20000mAh Power Bank",
+      "public_description": "Grey portable USB-C battery pack",
+      "colour": "Grey",
+      "brand": "Anker",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-16T14:00:00+00:00",
+      "img_bg": [
+        110,
+        115,
+        125
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "f2ddd9b7-dc9f-4776-bafe-f0a69212b77f",
+      "category": "electronics",
+      "item_name": "Logitech Ergonomic Wireless Mouse",
+      "public_description": "Graphite wireless mouse with USB dongle",
+      "colour": "Grey",
+      "brand": "Logitech",
+      "zone_code": "BLK-B",
+      "approx_found_at": "2026-12-16T13:00:00+00:00",
+      "img_bg": [
+        85,
+        90,
+        98
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "c5ba9bb3-0f57-4cd6-82e0-3bedb7c53d97",
+      "category": "electronics",
+      "item_name": "Casio fx-991EX Calculator",
+      "public_description": "Black and silver scientific calculator",
+      "colour": "Black",
+      "brand": "Casio",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-16T12:00:00+00:00",
+      "img_bg": [
+        28,
+        30,
+        34
+      ],
+      "img_fg": [
+        210,
+        215,
+        220
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "cb7dec4c-d308-47d5-87d2-1fc18de6f443",
+      "category": "electronics",
+      "item_name": "SanDisk 64GB USB-C Drive",
+      "public_description": "Silver and black swivel metal flash drive",
+      "colour": "Silver",
+      "brand": "SanDisk",
+      "zone_code": "BLK-A",
+      "approx_found_at": "2026-12-16T11:00:00+00:00",
+      "img_bg": [
+        185,
+        190,
+        198
+      ],
+      "img_fg": [
+        195,
+        45,
+        45
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "cf9f2db6-34eb-400c-97b0-b72ac96dcf8b",
+      "category": "accessories",
+      "item_name": "Fastrack Steel Wristwatch",
+      "public_description": "Silver dial stainless steel strap watch",
+      "colour": "Silver",
+      "brand": "Fastrack",
+      "zone_code": "AUD",
+      "approx_found_at": "2026-12-16T10:00:00+00:00",
+      "img_bg": [
+        195,
+        200,
+        208
+      ],
+      "img_fg": [
+        35,
+        45,
+        65
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "fa0aa680-ee6e-4f10-ad8c-5094ac6fd6cf",
+      "category": "accessories",
+      "item_name": "Ray-Ban Wayfarer Sunglasses",
+      "public_description": "Black polarized sunglasses in brown case",
+      "colour": "Black",
+      "brand": "Ray-Ban",
+      "zone_code": "CANTEEN",
+      "approx_found_at": "2026-12-16T09:00:00+00:00",
+      "img_bg": [
+        22,
+        22,
+        26
+      ],
+      "img_fg": [
+        130,
+        82,
+        42
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "95070ad4-a894-4e55-863f-3bdd3162277d",
+      "category": "accessories",
+      "item_name": "boAt Airdopes Earbuds Case",
+      "public_description": "Black oval TWS charging case with cable",
+      "colour": "Black",
+      "brand": "boAt",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-16T08:00:00+00:00",
+      "img_bg": [
+        24,
+        26,
+        30
+      ],
+      "img_fg": [
+        235,
+        235,
+        240
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "201f9d2c-e1b4-4a7a-be33-0a58bab6be8b",
+      "category": "accessories",
+      "item_name": "Lenskart Titanium Eyeglasses",
+      "public_description": "Gunmetal thin frame spectacles in black case",
+      "colour": "Grey",
+      "brand": "Lenskart",
+      "zone_code": "AUD",
+      "approx_found_at": "2026-12-16T07:00:00+00:00",
+      "img_bg": [
+        95,
+        100,
+        110
+      ],
+      "img_fg": [
+        25,
+        25,
+        30
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "c8fe348c-6faf-46b8-bed4-735f72587e60",
+      "category": "identity_documents",
+      "item_name": "Campus Bus Pass Sleeve",
+      "public_description": "White transparent holder with college bus pass",
+      "colour": "White",
+      "brand": "EEC",
+      "zone_code": "GATE",
+      "approx_found_at": "2026-12-16T06:00:00+00:00",
+      "img_bg": [
+        235,
+        238,
+        242
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "e135075c-21bb-43b7-a686-25fb93d25c23",
+      "category": "other_items",
+      "item_name": "Milton Blue Steel Flask",
+      "public_description": "Matte blue 1L insulated thermosteel bottle",
+      "colour": "Blue",
+      "brand": "Milton",
+      "zone_code": "CANTEEN",
+      "approx_found_at": "2026-12-16T05:00:00+00:00",
+      "img_bg": [
+        35,
+        105,
+        190
+      ],
+      "img_fg": [
+        205,
+        210,
+        218
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "26efb85d-6d54-4814-935f-d32a6a8a9708",
+      "category": "other_items",
+      "item_name": "Tamil Literary Notebook (தமிழ் குறிப்பேடு)",
+      "public_description": "Yellow hardcover notebook with red bookmark",
+      "colour": "Yellow",
+      "brand": "Navneet",
+      "zone_code": "LIB",
+      "approx_found_at": "2026-12-16T04:00:00+00:00",
+      "img_bg": [
+        230,
+        185,
+        45
+      ],
+      "img_fg": [
+        190,
+        45,
+        45
+      ],
+      "shape": "rect"
+    }
+  ],
+  "lost_queries": [
+    {
+      "id": "e1e78112-2c37-4589-959d-b0720078ad34",
+      "expected_found_id": "8c104c0f-5922-4724-b99b-7b424e06b3bf",
+      "category": "bags",
+      "item_name": "Black Rucksack Bag",
+      "public_description": "Dark laptop rucksack missing from second floor reading room",
+      "colour": "Charcoal",
+      "brand": "Wildcraft",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-17T07:00:00+00:00",
+      "img_bg": [
+        22,
+        26,
+        35
+      ],
+      "img_fg": [
+        60,
+        70,
+        85
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "80139bbe-2255-46a3-b951-5cf1ae63f415",
+      "expected_found_id": "39986750-e340-4a55-a8bb-572cdc2e0666",
+      "category": "bags",
+      "item_name": "Black Laptop Bag",
+      "public_description": "Left my dark bag outside seminar hall",
+      "colour": "Black",
+      "brand": "American Tourister",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-17T06:00:00+00:00",
+      "img_bg": [
+        28,
+        30,
+        42
+      ],
+      "img_fg": [
+        180,
+        95,
+        45
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "eb6a7dd1-daae-4cd2-829f-d1f7ed92a73c",
+      "expected_found_id": "475d723c-a9f1-4870-9304-ca9a820d3d29",
+      "category": "bags",
+      "item_name": "Maroon College Bag",
+      "public_description": "Red travel bag forgotten near entrance security gate",
+      "colour": "Maroon",
+      "brand": "Skybags",
+      "zone_code": "CANTEEN",
+      "approx_lost_at": "2026-12-17T05:00:00+00:00",
+      "img_bg": [
+        185,
+        38,
+        48
+      ],
+      "img_fg": [
+        140,
+        145,
+        155
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "8609a28c-bb35-45dc-8019-ebd2d9239db4",
+      "expected_found_id": "63941659-a61c-4b4e-8fe2-8baae3ee684e",
+      "category": "bags",
+      "item_name": "Sports Carry Bag",
+      "public_description": "Olive green gym holdall left at food court table",
+      "colour": "Olive",
+      "brand": "Wildcraft",
+      "zone_code": "CANTEEN",
+      "approx_lost_at": "2026-12-17T04:00:00+00:00",
+      "img_bg": [
+        55,
+        110,
+        65
+      ],
+      "img_fg": [
+        210,
+        210,
+        195
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "bcdb8a36-bdd6-4f2a-9c59-d3c9b4aed613",
+      "expected_found_id": "17a80453-4e74-4664-b77d-5b406e443a09",
+      "category": "mobile_phones",
+      "item_name": "Blue Android Cellphone",
+      "public_description": "Misplaced my Samsung handset at canteen counter",
+      "colour": "Blue",
+      "brand": "Samsung",
+      "zone_code": "CANTEEN",
+      "approx_lost_at": "2026-12-17T03:00:00+00:00",
+      "img_bg": [
+        25,
+        55,
+        140
+      ],
+      "img_fg": [
+        190,
+        210,
+        240
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "dde67bc4-93ed-43e9-a24e-6d3f4e2a7171",
+      "expected_found_id": "db2e98a5-d78f-49c3-a0f1-e8bf30240660",
+      "category": "mobile_phones",
+      "item_name": "Black Mobile Handset",
+      "public_description": "Dropped iPhone with magnetic ring back cover near auditorium",
+      "colour": "Black",
+      "brand": "Apple",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-17T02:00:00+00:00",
+      "img_bg": [
+        20,
+        20,
+        24
+      ],
+      "img_fg": [
+        200,
+        200,
+        210
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "d108f451-9da6-4c95-9d00-7e6fad4eda97",
+      "expected_found_id": "e92c31c0-92c5-4832-a412-dd8c3b019541",
+      "category": "mobile_phones",
+      "item_name": "Green OnePlus Mobile",
+      "public_description": "Olive Nord phone misplaced after symposium",
+      "colour": "Green",
+      "brand": "OnePlus",
+      "zone_code": "AUD",
+      "approx_lost_at": "2026-12-17T01:00:00+00:00",
+      "img_bg": [
+        55,
+        130,
+        85
+      ],
+      "img_fg": [
+        200,
+        215,
+        205
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "9ce83faf-954d-4eb0-818b-9f3cfd5bfb8e",
+      "expected_found_id": "4b84fe98-7824-4c91-b236-2be0af03d4fb",
+      "category": "laptops",
+      "item_name": "Grey Notebook Computer",
+      "public_description": "Silver Dell ultrabook inside padded sleeve left at library",
+      "colour": "Grey",
+      "brand": "Dell",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-17T00:00:00+00:00",
+      "img_bg": [
+        175,
+        182,
+        192
+      ],
+      "img_fg": [
+        80,
+        90,
+        105
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "f2bdf05a-5e0c-4143-a624-fa484622801f",
+      "expected_found_id": "ea97f27a-b47d-4c0c-957b-069449a32195",
+      "category": "laptops",
+      "item_name": "ThinkPad Laptop",
+      "public_description": "Dark Lenovo workstation missing from mechanical lab",
+      "colour": "Black",
+      "brand": "Lenovo",
+      "zone_code": "BLK-B",
+      "approx_lost_at": "2026-12-16T23:00:00+00:00",
+      "img_bg": [
+        25,
+        25,
+        28
+      ],
+      "img_fg": [
+        200,
+        40,
+        40
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "9277c92d-5bd3-460f-8f29-7659f82e10a3",
+      "expected_found_id": "737f5383-ecba-48cc-ad5a-9cbd6f046859",
+      "category": "laptops",
+      "item_name": "Laptop Power Adapter",
+      "public_description": "HP charging cable and adapter forgotten in classroom",
+      "colour": "Black",
+      "brand": "HP",
+      "zone_code": "BLK-B",
+      "approx_lost_at": "2026-12-16T22:00:00+00:00",
+      "img_bg": [
+        28,
+        28,
+        32
+      ],
+      "img_fg": [
+        35,
+        135,
+        225
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "40450ab3-b4ee-4d3f-844d-3ebb2e1ca92d",
+      "expected_found_id": "386385e5-96e4-48af-8837-7ad4f5b6336c",
+      "category": "wallets",
+      "item_name": "Leather Purse",
+      "public_description": "Tan brown men's card wallet dropped in auditorium row",
+      "colour": "Brown",
+      "brand": "Woodland",
+      "zone_code": "AUD",
+      "approx_lost_at": "2026-12-16T21:00:00+00:00",
+      "img_bg": [
+        120,
+        72,
+        38
+      ],
+      "img_fg": [
+        165,
+        110,
+        65
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "797f9dcf-cd2e-45d7-b88a-4a2e8e8cdb9d",
+      "expected_found_id": "22d4dbec-2403-45a1-a325-6ac7c95ea1cf",
+      "category": "wallets",
+      "item_name": "Dark Card Wallet",
+      "public_description": "Slim black leather pocket wallet misplaced near library",
+      "colour": "Black",
+      "brand": "Titan",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T20:00:00+00:00",
+      "img_bg": [
+        20,
+        20,
+        22
+      ],
+      "img_fg": [
+        100,
+        105,
+        115
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "422b1747-b159-4fdc-ac71-4b82ecf747db",
+      "expected_found_id": "68ac71e6-08c7-4c3c-86b9-983d53e15105",
+      "category": "wallets",
+      "item_name": "Brown Card Pouch",
+      "public_description": "Light brown card case lost around IT block",
+      "colour": "Tan",
+      "brand": "Tommy Hilfiger",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T19:00:00+00:00",
+      "img_bg": [
+        175,
+        120,
+        70
+      ],
+      "img_fg": [
+        35,
+        55,
+        115
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "cbe18faa-8a5d-4642-9dc3-82511bffb6a2",
+      "expected_found_id": "698bc5e9-7ff0-455b-94c1-bf428c9d8558",
+      "category": "keys",
+      "item_name": "Bike Key Bunch (வாகன சாவி)",
+      "public_description": "Lost silver scooter ignition key near main gate parking",
+      "colour": "Silver",
+      "brand": "Honda",
+      "zone_code": "GATE",
+      "approx_lost_at": "2026-12-16T18:00:00+00:00",
+      "img_bg": [
+        180,
+        185,
+        195
+      ],
+      "img_fg": [
+        40,
+        120,
+        200
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "dd81660d-d878-4b3f-b54b-48801db77bea",
+      "expected_found_id": "f286c981-618e-48fb-8039-d2081487f8ac",
+      "category": "keys",
+      "item_name": "Room Key Set",
+      "public_description": "Pair of brass room keys with blue ribbon",
+      "colour": "Navy",
+      "brand": "Yale",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T17:00:00+00:00",
+      "img_bg": [
+        40,
+        90,
+        195
+      ],
+      "img_fg": [
+        210,
+        175,
+        65
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "0525b768-416d-41dd-9c6f-f95f453a0821",
+      "expected_found_id": "2efa77ab-1cc8-41ec-b719-f4d0d4914c46",
+      "category": "books",
+      "item_name": "OS Course Textbook",
+      "public_description": "Blue hardcover OS book forgotten on reading desk",
+      "colour": "Blue",
+      "brand": "Wiley",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T16:00:00+00:00",
+      "img_bg": [
+        45,
+        95,
+        185
+      ],
+      "img_fg": [
+        235,
+        235,
+        240
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "d5ad1897-f2a8-4f45-8cb1-15ffcdb2babc",
+      "expected_found_id": "2ad38003-d532-474a-8ca2-9ee851f3c8a7",
+      "category": "books",
+      "item_name": "Mathematics Notebook",
+      "public_description": "Green Classmate spiral bound notes left in IT block",
+      "colour": "Green",
+      "brand": "Classmate",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T15:00:00+00:00",
+      "img_bg": [
+        40,
+        145,
+        85
+      ],
+      "img_fg": [
+        240,
+        240,
+        230
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "dbadef03-2e0d-4414-be90-5ffd0a4c7175",
+      "expected_found_id": "b58772ed-9b5a-43d9-b83f-453058b48a0c",
+      "category": "books",
+      "item_name": "Python DSA Book",
+      "public_description": "Orange Pearson programming manual left in library",
+      "colour": "Orange",
+      "brand": "Pearson",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T14:00:00+00:00",
+      "img_bg": [
+        225,
+        115,
+        35
+      ],
+      "img_fg": [
+        245,
+        245,
+        245
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "bb3aef63-a939-4c04-a0d2-65e923d9d9e2",
+      "expected_found_id": "429dff1e-23ef-47f9-a8ca-2247395aa3a3",
+      "category": "electronics",
+      "item_name": "Noise Cancelling Headset",
+      "public_description": "Matte black Sony wireless headset misplaced in canteen",
+      "colour": "Black",
+      "brand": "Sony",
+      "zone_code": "CANTEEN",
+      "approx_lost_at": "2026-12-16T13:00:00+00:00",
+      "img_bg": [
+        25,
+        28,
+        32
+      ],
+      "img_fg": [
+        185,
+        155,
+        95
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "c047da90-c853-46a3-84a3-f4f49beff83a",
+      "expected_found_id": "4f4a73ec-39a7-489a-ab02-8071bfcf00d5",
+      "category": "electronics",
+      "item_name": "Portable Phone Charger",
+      "public_description": "Grey Anker battery bank with braided USB cable",
+      "colour": "Silver",
+      "brand": "Anker",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T12:00:00+00:00",
+      "img_bg": [
+        110,
+        115,
+        125
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "0aeb7317-f0a2-4d48-a21f-ee52565874ba",
+      "expected_found_id": "f2ddd9b7-dc9f-4776-bafe-f0a69212b77f",
+      "category": "electronics",
+      "item_name": "Cordless Computer Mouse",
+      "public_description": "Dark grey Logitech mouse left on lab bench",
+      "colour": "Grey",
+      "brand": "Logitech",
+      "zone_code": "BLK-B",
+      "approx_lost_at": "2026-12-16T11:00:00+00:00",
+      "img_bg": [
+        85,
+        90,
+        98
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "266786ea-c0a4-4cb1-8a2a-7449c36b8b19",
+      "expected_found_id": "c5ba9bb3-0f57-4cd6-82e0-3bedb7c53d97",
+      "category": "electronics",
+      "item_name": "Scientific Calculator",
+      "public_description": "Black Casio exam calculator forgotten after test",
+      "colour": "Black",
+      "brand": "Casio",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T10:00:00+00:00",
+      "img_bg": [
+        28,
+        30,
+        34
+      ],
+      "img_fg": [
+        210,
+        215,
+        220
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "e430d484-a1c9-42c9-9554-723d44a00261",
+      "expected_found_id": "cb7dec4c-d308-47d5-87d2-1fc18de6f443",
+      "category": "electronics",
+      "item_name": "Type-C Thumb Drive",
+      "public_description": "Dual connector silver SanDisk pen drive",
+      "colour": "Silver",
+      "brand": "SanDisk",
+      "zone_code": "BLK-A",
+      "approx_lost_at": "2026-12-16T09:00:00+00:00",
+      "img_bg": [
+        185,
+        190,
+        198
+      ],
+      "img_fg": [
+        195,
+        45,
+        45
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "9e44bb2a-00fe-4572-bb4e-8d2d644b62ca",
+      "expected_found_id": "cf9f2db6-34eb-400c-97b0-b72ac96dcf8b",
+      "category": "accessories",
+      "item_name": "Analog Metal Watch",
+      "public_description": "Silver Fastrack wristwatch removed near auditorium",
+      "colour": "Silver",
+      "brand": "Fastrack",
+      "zone_code": "AUD",
+      "approx_lost_at": "2026-12-16T08:00:00+00:00",
+      "img_bg": [
+        195,
+        200,
+        208
+      ],
+      "img_fg": [
+        35,
+        45,
+        65
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "195f7288-d24e-4657-9e9b-c8514d357098",
+      "expected_found_id": "fa0aa680-ee6e-4f10-ad8c-5094ac6fd6cf",
+      "category": "accessories",
+      "item_name": "Dark Polarized Shades",
+      "public_description": "Black Ray-Ban eyewear inside brown hard box",
+      "colour": "Black",
+      "brand": "Ray-Ban",
+      "zone_code": "CANTEEN",
+      "approx_lost_at": "2026-12-16T07:00:00+00:00",
+      "img_bg": [
+        22,
+        22,
+        26
+      ],
+      "img_fg": [
+        130,
+        82,
+        42
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "052354f3-c44d-49a6-83fc-542b78e0bd9b",
+      "expected_found_id": "95070ad4-a894-4e55-863f-3bdd3162277d",
+      "category": "accessories",
+      "item_name": "Wireless Earbuds Pod",
+      "public_description": "Black boAt charging pod missing from study table",
+      "colour": "Black",
+      "brand": "boAt",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T06:00:00+00:00",
+      "img_bg": [
+        24,
+        26,
+        30
+      ],
+      "img_fg": [
+        235,
+        235,
+        240
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "96e9bb9c-ae9a-4f76-b09c-c0e0e49c1d1b",
+      "expected_found_id": "201f9d2c-e1b4-4a7a-be33-0a58bab6be8b",
+      "category": "accessories",
+      "item_name": "Prescription Spectacles",
+      "public_description": "Thin metal frame reading glasses inside black box",
+      "colour": "Grey",
+      "brand": "Lenskart",
+      "zone_code": "AUD",
+      "approx_lost_at": "2026-12-16T05:00:00+00:00",
+      "img_bg": [
+        95,
+        100,
+        110
+      ],
+      "img_fg": [
+        25,
+        25,
+        30
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "f4027bf8-7ada-4aec-8321-97a938f8e072",
+      "expected_found_id": "c8fe348c-6faf-46b8-bed4-735f72587e60",
+      "category": "identity_documents",
+      "item_name": "Transit ID Lanyard",
+      "public_description": "White plastic card holder containing bus pass",
+      "colour": "White",
+      "brand": "EEC",
+      "zone_code": "GATE",
+      "approx_lost_at": "2026-12-16T04:00:00+00:00",
+      "img_bg": [
+        235,
+        238,
+        242
+      ],
+      "img_fg": [
+        34,
+        211,
+        238
+      ],
+      "shape": "rect"
+    },
+    {
+      "id": "b0fc38ec-d038-4b5c-81e4-6126d0970316",
+      "expected_found_id": "e135075c-21bb-43b7-a686-25fb93d25c23",
+      "category": "other_items",
+      "item_name": "Insulated Water Bottle",
+      "public_description": "Blue Milton steel flask forgotten in reading hall",
+      "colour": "Blue",
+      "brand": "Milton",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T03:00:00+00:00",
+      "img_bg": [
+        35,
+        105,
+        190
+      ],
+      "img_fg": [
+        205,
+        210,
+        218
+      ],
+      "shape": "circle"
+    },
+    {
+      "id": "4a5e6487-0827-470c-88c6-bf4eb60470dc",
+      "expected_found_id": "26efb85d-6d54-4814-935f-d32a6a8a9708",
+      "category": "other_items",
+      "item_name": "Yellow Literature Book (தமிழ் இலக்கியம்)",
+      "public_description": "Yellow Navneet hardcover Tamil notes lost in library",
+      "colour": "Yellow",
+      "brand": "Navneet",
+      "zone_code": "LIB",
+      "approx_lost_at": "2026-12-16T02:00:00+00:00",
+      "img_bg": [
+        230,
+        185,
+        45
+      ],
+      "img_fg": [
+        190,
+        45,
+        45
+      ],
+      "shape": "rect"
+    }
+  ],
+  "labelled_pairs": [
+    {
+      "lost_idx": 0,
+      "found_idx": 0,
+      "is_match": true
+    },
+    {
+      "lost_idx": 0,
+      "found_idx": 1,
+      "is_match": false
+    },
+    {
+      "lost_idx": 1,
+      "found_idx": 1,
+      "is_match": true
+    },
+    {
+      "lost_idx": 1,
+      "found_idx": 2,
+      "is_match": false
+    },
+    {
+      "lost_idx": 2,
+      "found_idx": 2,
+      "is_match": true
+    },
+    {
+      "lost_idx": 2,
+      "found_idx": 3,
+      "is_match": false
+    },
+    {
+      "lost_idx": 3,
+      "found_idx": 3,
+      "is_match": true
+    },
+    {
+      "lost_idx": 3,
+      "found_idx": 4,
+      "is_match": false
+    },
+    {
+      "lost_idx": 4,
+      "found_idx": 4,
+      "is_match": true
+    },
+    {
+      "lost_idx": 4,
+      "found_idx": 5,
+      "is_match": false
+    },
+    {
+      "lost_idx": 5,
+      "found_idx": 5,
+      "is_match": true
+    },
+    {
+      "lost_idx": 5,
+      "found_idx": 6,
+      "is_match": false
+    },
+    {
+      "lost_idx": 6,
+      "found_idx": 6,
+      "is_match": true
+    },
+    {
+      "lost_idx": 6,
+      "found_idx": 7,
+      "is_match": false
+    },
+    {
+      "lost_idx": 7,
+      "found_idx": 7,
+      "is_match": true
+    },
+    {
+      "lost_idx": 7,
+      "found_idx": 8,
+      "is_match": false
+    },
+    {
+      "lost_idx": 8,
+      "found_idx": 8,
+      "is_match": true
+    },
+    {
+      "lost_idx": 8,
+      "found_idx": 9,
+      "is_match": false
+    },
+    {
+      "lost_idx": 9,
+      "found_idx": 9,
+      "is_match": true
+    },
+    {
+      "lost_idx": 9,
+      "found_idx": 10,
+      "is_match": false
+    },
+    {
+      "lost_idx": 10,
+      "found_idx": 10,
+      "is_match": true
+    },
+    {
+      "lost_idx": 10,
+      "found_idx": 11,
+      "is_match": false
+    },
+    {
+      "lost_idx": 11,
+      "found_idx": 11,
+      "is_match": true
+    },
+    {
+      "lost_idx": 11,
+      "found_idx": 12,
+      "is_match": false
+    },
+    {
+      "lost_idx": 12,
+      "found_idx": 12,
+      "is_match": true
+    },
+    {
+      "lost_idx": 12,
+      "found_idx": 13,
+      "is_match": false
+    },
+    {
+      "lost_idx": 13,
+      "found_idx": 13,
+      "is_match": true
+    },
+    {
+      "lost_idx": 13,
+      "found_idx": 14,
+      "is_match": false
+    },
+    {
+      "lost_idx": 14,
+      "found_idx": 14,
+      "is_match": true
+    },
+    {
+      "lost_idx": 14,
+      "found_idx": 15,
+      "is_match": false
+    },
+    {
+      "lost_idx": 15,
+      "found_idx": 15,
+      "is_match": true
+    },
+    {
+      "lost_idx": 15,
+      "found_idx": 16,
+      "is_match": false
+    },
+    {
+      "lost_idx": 16,
+      "found_idx": 16,
+      "is_match": true
+    },
+    {
+      "lost_idx": 16,
+      "found_idx": 17,
+      "is_match": false
+    },
+    {
+      "lost_idx": 17,
+      "found_idx": 17,
+      "is_match": true
+    },
+    {
+      "lost_idx": 17,
+      "found_idx": 18,
+      "is_match": false
+    },
+    {
+      "lost_idx": 18,
+      "found_idx": 18,
+      "is_match": true
+    },
+    {
+      "lost_idx": 18,
+      "found_idx": 19,
+      "is_match": false
+    },
+    {
+      "lost_idx": 19,
+      "found_idx": 19,
+      "is_match": true
+    },
+    {
+      "lost_idx": 19,
+      "found_idx": 20,
+      "is_match": false
+    },
+    {
+      "lost_idx": 20,
+      "found_idx": 20,
+      "is_match": true
+    },
+    {
+      "lost_idx": 20,
+      "found_idx": 21,
+      "is_match": false
+    },
+    {
+      "lost_idx": 21,
+      "found_idx": 21,
+      "is_match": true
+    },
+    {
+      "lost_idx": 21,
+      "found_idx": 22,
+      "is_match": false
+    },
+    {
+      "lost_idx": 22,
+      "found_idx": 22,
+      "is_match": true
+    },
+    {
+      "lost_idx": 22,
+      "found_idx": 23,
+      "is_match": false
+    },
+    {
+      "lost_idx": 23,
+      "found_idx": 23,
+      "is_match": true
+    },
+    {
+      "lost_idx": 23,
+      "found_idx": 24,
+      "is_match": false
+    },
+    {
+      "lost_idx": 24,
+      "found_idx": 24,
+      "is_match": true
+    },
+    {
+      "lost_idx": 24,
+      "found_idx": 25,
+      "is_match": false
+    },
+    {
+      "lost_idx": 25,
+      "found_idx": 25,
+      "is_match": true
+    },
+    {
+      "lost_idx": 25,
+      "found_idx": 26,
+      "is_match": false
+    },
+    {
+      "lost_idx": 26,
+      "found_idx": 26,
+      "is_match": true
+    },
+    {
+      "lost_idx": 26,
+      "found_idx": 27,
+      "is_match": false
+    },
+    {
+      "lost_idx": 27,
+      "found_idx": 27,
+      "is_match": true
+    },
+    {
+      "lost_idx": 27,
+      "found_idx": 28,
+      "is_match": false
+    },
+    {
+      "lost_idx": 28,
+      "found_idx": 28,
+      "is_match": true
+    },
+    {
+      "lost_idx": 28,
+      "found_idx": 29,
+      "is_match": false
+    },
+    {
+      "lost_idx": 29,
+      "found_idx": 29,
+      "is_match": true
+    },
+    {
+      "lost_idx": 29,
+      "found_idx": 0,
+      "is_match": false
+    }
+  ]
+}

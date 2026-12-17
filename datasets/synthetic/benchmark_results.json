@@ -1,0 +1,46 @@
+{
+  "matching_comparison": [
+    {
+      "method": "keyword",
+      "queries": 30,
+      "pool_size": 30,
+      "labelled_pairs": 60,
+      "top1_accuracy_pct": 93.33,
+      "top3_recall_pct": 100.0,
+      "mrr": 0.9611,
+      "total_latency_ms": 11.81,
+      "avg_latency_per_query_ms": 0.39
+    },
+    {
+      "method": "text_structured",
+      "queries": 30,
+      "pool_size": 30,
+      "labelled_pairs": 60,
+      "top1_accuracy_pct": 100.0,
+      "top3_recall_pct": 100.0,
+      "mrr": 1.0,
+      "total_latency_ms": 2003.79,
+      "avg_latency_per_query_ms": 66.79
+    },
+    {
+      "method": "multimodal_full",
+      "queries": 30,
+      "pool_size": 30,
+      "labelled_pairs": 60,
+      "top1_accuracy_pct": 100.0,
+      "top3_recall_pct": 100.0,
+      "mrr": 1.0,
+      "total_latency_ms": 2132.32,
+      "avg_latency_per_query_ms": 71.08
+    }
+  ],
+  "fraud_rule_evaluation": {
+    "total_scenarios": 20,
+    "tp": 10,
+    "fp": 0,
+    "tn": 10,
+    "fn": 0,
+    "false_positive_rate_pct": 0.0,
+    "false_negative_rate_pct": 0.0
+  }
+}
